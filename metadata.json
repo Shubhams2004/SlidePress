@@ -1,0 +1,6 @@
+{
+  "name": "SlidePress — PPTX to PDF Converter",
+  "description": "Convert PowerPoint (.pptx) files to PDF entirely in your browser with local font preservation, drag-and-drop batch queue, progress tracking, ZIP batch download, dark mode, and detailed conversion logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
